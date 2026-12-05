@@ -37,7 +37,7 @@
 	  "install_type": "layout",
 	  "package_folder_name": "fsltl-traffic-base",
 	  "requires_addon_name": "FSLTL Traffic Base",
-	  "requires_addon_version": "1.6.1",
+	  "requires_addon_version": "1.7.0",
 	  "download_url": "Livery/Togalair-MTL.zip",
 	  "sha256": "658469A9A15113D31F6C4946AEEDA227D0748CF54659AFEDF1C5C88E1BAEBB4F",
 	  "files": [
