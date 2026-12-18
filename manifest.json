@@ -6,7 +6,7 @@
       "name": "Airbus A359 - Togalair",
       "aircraft": "A350",
       "author": "Neilimix",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Livree Togalair A350 avec sharklets",
       "thumbnail_url": "thumbnails/a350-togalair.png",
 	  "gallery_urls": [
@@ -18,7 +18,7 @@
       "install_type": "community",
       "package_folder_name": "togalair-inibuilds-a350-900-togalair",
       "download_url": "Livery/togalair-inibuilds-a350-900-togalair.zip",
-      "sha256": "34615830b67acd56c63493b5380a65775594b5f795baa6c4c9a389295095ee3b"
+      "sha256": "3a81a003e4720af967551650db083ccafef8061982bf3ce1b8877b43b7f86486"
     },
 	{
 	  "id": "fsltl-togalair-mtl",
@@ -37,7 +37,7 @@
 	  "install_type": "layout",
 	  "package_folder_name": "fsltl-traffic-base",
 	  "requires_addon_name": "FSLTL Traffic Base",
-	  "requires_addon_version": "1.6.1",
+	  "requires_addon_version": "1.7.0",
 	  "download_url": "Livery/Togalair-MTL.zip",
 	  "sha256": "658469A9A15113D31F6C4946AEEDA227D0748CF54659AFEDF1C5C88E1BAEBB4F",
 	  "files": [
@@ -199,6 +199,25 @@
       "package_folder_name": "synaptic-a220-togalair-livery",
       "download_url": "Livery/synaptic-a220-togalair-livery.zip",
       "sha256": "1782191D8B3557A305CE02DD3CED70788F7EF57191221B5190D59003489DE57C"
+    },
+	{
+      "id": "A346-Togalair-FLONG",
+      "name": "Airbus A346 - Togalair",
+      "aircraft": "A356",
+      "author": "Neilimix",
+      "version": "0.1.0",
+      "description": "Livree Togalair A346",
+      "thumbnail_url": "thumbnails/a346-togalair.png",
+	  "gallery_urls": [
+		"thumbnails/a346-togalair.png",
+		"thumbnails/a346-togalair-2.png",
+		"thumbnails/a346-togalair-3.png",
+		"thumbnails/a346-togalair-4.png"
+	  ],
+      "install_type": "community",
+      "package_folder_name": "togalair-tgl-a346-flong",
+      "download_url": "Livery/togalair-tgl-a346-flong.zip",
+      "sha256": "B230E785C04F9A76BF086839B293FC7646E0BAFA022C62A18D6E59BF74B50273"
     }
   ]
 }
