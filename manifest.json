@@ -6,7 +6,7 @@
       "name": "Airbus A359 - Togalair",
       "aircraft": "A350",
       "author": "Neilimix",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "description": "Livree Togalair A350 avec sharklets",
       "thumbnail_url": "thumbnails/a350-togalair.png",
 	  "gallery_urls": [
@@ -18,7 +18,7 @@
       "install_type": "community",
       "package_folder_name": "togalair-inibuilds-a350-900-togalair",
       "download_url": "Livery/togalair-inibuilds-a350-900-togalair.zip",
-      "sha256": "34615830b67acd56c63493b5380a65775594b5f795baa6c4c9a389295095ee3b"
+      "sha256": "3a81a003e4720af967551650db083ccafef8061982bf3ce1b8877b43b7f86486"
     },
 	{
 	  "id": "fsltl-togalair-mtl",
