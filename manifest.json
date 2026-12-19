@@ -25,7 +25,7 @@
 	  "name": "FSLTL - Togalair (Vatsim)",
 	  "aircraft": "All",
 	  "author": "Neilimix",
-	  "version": "1.2.0",
+	  "version": "1.4.0",
 	  "description": "Livree Togalair pour le trafic IA FSLTL",
 	  "thumbnail_url": "thumbnails/fsltl-mtl-togalair.png",
 	  "gallery_urls": [
@@ -39,7 +39,7 @@
 	  "requires_addon_name": "FSLTL Traffic Base",
 	  "requires_addon_version": "1.7.0",
 	  "download_url": "Livery/Togalair-MTL.zip",
-	  "sha256": "DD8F2E139F827D1AAA8677437D76EE7E84C7015F6868D73E2508A5B66AD19320",
+	  "sha256": "0DDDB9CDFEC28F2A412C034D4C99C709670CFB73305A10B4489392AC83FFB373",
 	  "files": [
 	    {
 	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/aircraft.cfg",
@@ -71,11 +71,11 @@
 	    },
 	    {
 	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds",
-	      "sha256": "780CB2A5B9DA7E3DC1D7132BC51AAF1A877144F3BBF88E5B3AF3B0C9E564CB76"
+	      "sha256": "9D29DBB2744F95964127D3593F573DA166C85054459480CF496BA2ACB1C0347C"
 	    },
 	    {
 	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds.json",
-	      "sha256": "3A95DAB0EA6D4928D783E1A83AFFA3B3F0EDD581733985C469AE298A5B54C730"
+	      "sha256": "C1D65958E3E9D3A1FEFFB362EF503BE71F2E1ECCDA6F989B1625E9D728A8CD89"
 	    },
 	    {
 	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/texture.cfg",
@@ -120,6 +120,34 @@
 	    {
 	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/TFS_A343_T.PNG.DDS.json",
 	      "sha256": "DF16C440EE128384D9B6B82F36AA4D225E78F43BC1BDDC2B1B0D962C7DE75E17"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/aircraft.cfg",
+	      "sha256": "042AF79A7911F16BB8CBB013E3C9AF4EE302B45046359A02CB47611835DDF73A"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/model.TGL/model.CFG",
+	      "sha256": "806567C6BFD11669640396E58EB9D23B63B2940BBC478BE65CC166C1D6618176"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/texture.CFG",
+	      "sha256": "DD9F1E17058BF07A8FA0E9A874E824B90A342EA4F4C920960512AD4F5E69838F"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_A_PK.PNG.DDS",
+	      "sha256": "B5C167E2EB5CB0B3587AFFC96AA13CCBF87E79AF1424FE3FCA31C92F3BD3FB69"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_A_PK.PNG.DDS.json",
+	      "sha256": "B16EA337BBFF298F0EA90EB0D1594F34E5D79741217AB732BCA4A59075BEFB92"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_B_PK.PNG.DDS",
+	      "sha256": "917B8ECF8295D230124D39AB64BCC322CA02B67683EE8D70EE3AA3A07D8B5CE4"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_B_PK.PNG.DDS.json",
+	      "sha256": "B2E61619F4591A13915B197856F196B8CF462C3A314C963DAFA5349215969804"
 	    }
 	  ]
 	},
@@ -141,44 +169,6 @@
       "package_folder_name": "togalair-aircraft-b777300er-livery-ftobb",
       "download_url": "Livery/togalair-aircraft-b777300er-livery-ftobb.zip",
       "sha256": "E58CEF32B9E4F2033B5EA0B7934A6FE22CBA5765CE1B4A6036A2EFF68B8576E7"
-    },
-	{
-      "id": "A350-Togalair-F1",
-      "name": "Airbus A359 - Togalair F1",
-      "aircraft": "A350",
-      "author": "NEIRDA",
-      "version": "0.0.14",
-      "description": "Livree Togalair F1 A350-900",
-      "thumbnail_url": "thumbnails/A350-900-Togalair-F1.png",
-	  "gallery_urls": [
-		"thumbnails/A350-900-Togalair-F1.png",
-		"thumbnails/A350-900-Togalair-F1-2.png",
-		"thumbnails/A350-900-Togalair-F1-3.png",
-		"thumbnails/A350-900-Togalair-F1-4.png"
-	  ],
-      "install_type": "community",
-      "package_folder_name": "a350-900-TOGALAIR-F1",
-      "download_url": "Livery/a350-900-TOGALAIR-F1.zip",
-      "sha256": "454DBAB584B809C8C9E003D1E0C54D6B32DE190AE1562AAC7AA6F57B57E6F5B7"
-    },
-	{
-      "id": "A35K-Togalair-F1",
-      "name": "Airbus A35K - Togalair F1",
-      "aircraft": "A350",
-      "author": "NEIRDA",
-      "version": "0.0.14",
-      "description": "Livree Togalair F1 A350-1000",
-      "thumbnail_url": "thumbnails/A350-1000-Togalair-F1.png",
-	  "gallery_urls": [
-		"thumbnails/A350-1000-Togalair-F1.png",
-		"thumbnails/A350-1000-Togalair-F1-2.png",
-		"thumbnails/A350-1000-Togalair-F1-3.png",
-		"thumbnails/A350-1000-Togalair-F1-4.png"
-	  ],
-      "install_type": "community",
-      "package_folder_name": "a350-1000-TOGALAIR-F1",
-      "download_url": "Livery/a350-1000-TOGALAIR-F1.zip",
-      "sha256": "D15AB834025FE6B0C2F128DAFD6517B34320FCC9D3A326687B9B9A8A91BD5942"
     },
 	{
       "id": "A319-Togarthur",
