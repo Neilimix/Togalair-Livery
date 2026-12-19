@@ -25,7 +25,7 @@
 	  "name": "FSLTL - Togalair (Vatsim)",
 	  "aircraft": "All",
 	  "author": "Neilimix",
-	  "version": "1.1.0",
+	  "version": "1.2.0",
 	  "description": "Livree Togalair pour le trafic IA FSLTL",
 	  "thumbnail_url": "thumbnails/fsltl-mtl-togalair.png",
 	  "gallery_urls": [
@@ -39,73 +39,89 @@
 	  "requires_addon_name": "FSLTL Traffic Base",
 	  "requires_addon_version": "1.7.0",
 	  "download_url": "Livery/Togalair-MTL.zip",
-	  "sha256": "658469A9A15113D31F6C4946AEEDA227D0748CF54659AFEDF1C5C88E1BAEBB4F",
+	  "sha256": "DD8F2E139F827D1AAA8677437D76EE7E84C7015F6868D73E2508A5B66AD19320",
 	  "files": [
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A320_TGL/aircraft.cfg",
-		  "sha256": "607f22a8459633f831cfb794f097280b50afffa25753ce01a4bd7e38a699d5b8"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A320_TGL/model.TGL/model.cfg",
-		  "sha256": "0267ec2973330716c4071c436ffc2b4f14e630b953db104b3c1de6dbbb29b869"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/FAIB_A320_CFM_T.PNG.dds",
-		  "sha256": "33cb0ddc3a5a1d5c9308345acf1124780d692ab8f941475d541744be88232460"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/FAIB_A320_CFM_T.PNG.dds.json",
-		  "sha256": "3a95dab0ea6d4928d783e1a83affa3b3f0edd581733985c469ae298a5b54c730"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/texture.cfg",
-		  "sha256": "c5022976e7798e1b94f176bfc96c5f66504c28690ff6a2669b6fd2aa5e3204e5"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A359_TGL/aircraft.cfg",
-		  "sha256": "A3295CEBCB2AFB5A00490B8A6BAF12BD3DEA9CA72C10E2993C771A1C979D1E0C"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A359_TGL/model.TGL/model.cfg",
-		  "sha256": "21682E51632719BC5EFADAEC703AB566BE5BE6F8ACADC2008D6BA2B0DF10AB8B"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds",
-		  "sha256": "780CB2A5B9DA7E3DC1D7132BC51AAF1A877144F3BBF88E5B3AF3B0C9E564CB76"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds.json",
-		  "sha256": "3A95DAB0EA6D4928D783E1A83AFFA3B3F0EDD581733985C469AE298A5B54C730"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/texture.cfg",
-		  "sha256": "87011BC1DD0DF9E7EB7407B7DB5BF7A6A59F80B18393DB38EA3E78EE151E2629"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/texture.cfg",
-		  "sha256": "7B55E024A604DD075865712A3EECA044F0FCDF86A25421157D3CC716821C76D4"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/aircraft.cfg",
-		  "sha256": "89B4927C53172A65D6DFC7C5C6CFBAD26300FE5F15C2E7386090CAF158EF466E"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/MODEL.TGL/model.CFG",
-		  "sha256": "97DC948FD489DCF0D33CC49B3F69DCB76C09E5B65CBB1E4CA1101A3E957630D9"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS",
-		  "sha256": "5C7919323776115549C15D69A5AD65E185EEE50820945EBAB189D37700D5142A"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS.json",
-		  "sha256": "FE0D50AF4FBC927AAB3D539FE12BF694239C327EB06667CC14C4E4AD70A6C2D7"
-		},
-		{
-		  "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS.json",
-		  "sha256": "FE0D50AF4FBC927AAB3D539FE12BF694239C327EB06667CC14C4E4AD70A6C2D7"
-		}
-			]
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/aircraft.cfg",
+	      "sha256": "607F22A8459633F831CFB794F097280B50AFFFA25753CE01A4BD7E38A699D5B8"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/model.TGL/model.cfg",
+	      "sha256": "0267EC2973330716C4071C436FFC2B4F14E630B953DB104B3C1DE6DBBB29B869"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/FAIB_A320_CFM_T.PNG.dds",
+	      "sha256": "33CB0DDC3A5A1D5C9308345ACF1124780D692AB8F941475D541744BE88232460"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/FAIB_A320_CFM_T.PNG.dds.json",
+	      "sha256": "3A95DAB0EA6D4928D783E1A83AFFA3B3F0EDD581733985C469AE298A5B54C730"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/texture.cfg",
+	      "sha256": "C5022976E7798E1B94F176BFC96C5F66504C28690FF6A2669B6FD2AA5E3204E5"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/aircraft.cfg",
+	      "sha256": "2208F8DED5A610DE23E11773C477BF5B80C27743323026C9940FF58F651F3C7A"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/model.TGL/model.cfg",
+	      "sha256": "21682E51632719BC5EFADAEC703AB566BE5BE6F8ACADC2008D6BA2B0DF10AB8B"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds",
+	      "sha256": "780CB2A5B9DA7E3DC1D7132BC51AAF1A877144F3BBF88E5B3AF3B0C9E564CB76"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds.json",
+	      "sha256": "3A95DAB0EA6D4928D783E1A83AFFA3B3F0EDD581733985C469AE298A5B54C730"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/texture.cfg",
+	      "sha256": "87011BC1DD0DF9E7EB7407B7DB5BF7A6A59F80B18393DB38EA3E78EE151E2629"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/texture.CFG",
+	      "sha256": "7B55E024A604DD075865712A3EECA044F0FCDF86A25421157D3CC716821C76D4"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/aircraft.cfg",
+	      "sha256": "89B4927C53172A65D6DFC7C5C6CFBAD26300FE5F15C2E7386090CAF158EF466E"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/MODEL.TGL/model.CFG",
+	      "sha256": "97DC948FD489DCF0D33CC49B3F69DCB76C09E5B65CBB1E4CA1101A3E957630D9"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS",
+	      "sha256": "5C7919323776115549C15D69A5AD65E185EEE50820945EBAB189D37700D5142A"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS.json",
+	      "sha256": "FE0D50AF4FBC927AAB3D539FE12BF694239C327EB06667CC14C4E4AD70A6C2D7"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/aircraft.cfg",
+	      "sha256": "B22238F8D84501DF0C6C17ECEC9C9C00CC0075A6CACE7CC58332628C7587666A"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/model.TGL/model.cfg",
+	      "sha256": "5B4B804B890BE220FC484D8B6CC352C7FD08DF3862345D191EAE98E622939710"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/texture.cfg",
+	      "sha256": "B064A74D862B534E50A04E18A4A87E86D1B9CDE231EAB9410EB31166598306CF"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/TFS_A343_T.PNG.DDS",
+	      "sha256": "8A4DF897CD4711DA9361F53D4A62B13CF18C2A5FBB83B038A8C955E6AAC91726"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/TFS_A343_T.PNG.DDS.json",
+	      "sha256": "DF16C440EE128384D9B6B82F36AA4D225E78F43BC1BDDC2B1B0D962C7DE75E17"
+	    }
+	  ]
 	},
 	{
       "id": "B773ER-Togalair-FTOBB",
@@ -218,6 +234,25 @@
       "package_folder_name": "togalair-tgl-a346-flong",
       "download_url": "Livery/togalair-tgl-a346-flong.zip",
       "sha256": "B230E785C04F9A76BF086839B293FC7646E0BAFA022C62A18D6E59BF74B50273"
+    },
+	{
+      "id": "A388-Togalair-FLAID",
+      "name": "Airbus A388 - Togalair",
+      "aircraft": "A388",
+      "author": "Neilimix",
+      "version": "0.1.0",
+      "description": "Livree Togalair A388",
+      "thumbnail_url": "thumbnails/a388-togalair.png",
+	  "gallery_urls": [
+		"thumbnails/a388-togalair.png",
+		"thumbnails/a388-togalair-2.png",
+		"thumbnails/a388-togalair-3.png",
+		"thumbnails/a388-togalair-4.png"
+	  ],
+      "install_type": "community",
+      "package_folder_name": "togalair-aircraft-a380-togaffreux-laid",
+      "download_url": "Livery/togalair-aircraft-a380-togaffreux-laid.zip",
+      "sha256": "b221502d6c04c80d6082220f5f5d76cb7caf70fab9016ac738d3b1a4d5bea729"
     }
   ]
 }
