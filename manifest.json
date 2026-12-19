@@ -253,6 +253,25 @@
       "package_folder_name": "togalair-aircraft-a380-togaffreux-laid",
       "download_url": "Livery/togalair-aircraft-a380-togaffreux-laid.zip",
       "sha256": "b221502d6c04c80d6082220f5f5d76cb7caf70fab9016ac738d3b1a4d5bea729"
+    },
+	{
+      "id": "A343-Togalair-FOLD",
+      "name": "Airbus A343 - Togalair",
+      "aircraft": "A343",
+      "author": "Neilimix",
+      "version": "0.1.0",
+      "description": "Livree Togalair A343",
+      "thumbnail_url": "thumbnails/a343-togalair.png",
+	  "gallery_urls": [
+		"thumbnails/a343-togalair.png",
+		"thumbnails/a343-togalair-2.png",
+		"thumbnails/a343-togalair-3.png",
+		"thumbnails/a343-togalair-4.png"
+	  ],
+      "install_type": "community",
+      "package_folder_name": "togalair-aircraft-a340-300-old-rider-ldy",
+      "download_url": "Livery/togalair-aircraft-a340-300-old-rider-ldy.zip",
+      "sha256": "e9aa2b9d61c6b572e4319942dba8bff5acdcee7d437e02c9a767693dd8599772"
     }
   ]
 }
