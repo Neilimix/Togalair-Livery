@@ -262,6 +262,24 @@
       "package_folder_name": "togalair-aircraft-a340-300-old-rider-ldy",
       "download_url": "Livery/togalair-aircraft-a340-300-old-rider-ldy.zip",
       "sha256": "e9aa2b9d61c6b572e4319942dba8bff5acdcee7d437e02c9a767693dd8599772"
+    },
+	{
+      "id": "A320-Togalair-JEDI",
+      "name": "Airbus A320 - Togalair",
+      "aircraft": "A320",
+      "author": "Lucky Luke",
+      "version": "0.1.0",
+      "description": "Livree Togalair A320",
+      "thumbnail_url": "thumbnails/a320-togalair.png",
+	  "gallery_urls": [
+		"thumbnails/a320-togalair.png",
+		"thumbnails/a320-togalair-2.png",
+		"thumbnails/a320-togalair-3.png"
+	  ],
+      "install_type": "community",
+      "package_folder_name": "togalair-fnx-aircraft-320-liveries-togaonekenob",
+      "download_url": "Livery/togalair-fnx-aircraft-320-liveries-togaonekenob.zip",
+      "sha256": "b166b8ec0a5393d936b73ceb5d6c89dea1eb83472c5ef557852ffd4e86978ae9"
     }
   ]
 }
