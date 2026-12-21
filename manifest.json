@@ -318,6 +318,24 @@
       "package_folder_name": "togalair-a350-900-fhcdg",
       "download_url": "Livery/togalair-a350-900-fhcdg.zip",
       "sha256": "f501d5c7ba131422fac71071a4ab9ae23996aaeaf98bd87cf62a6e86dd46df31"
+    },
+	{
+      "id": "A35K-Togalair-GCDG",
+      "name": "Airbus A35K - Based in paris",
+      "aircraft": "A35K",
+      "author": "Neilimix",
+      "version": "0.1.0",
+      "description": "Livree Togalair A35K",
+      "thumbnail_url": "thumbnails/a35K-GCDG.png",
+	  "gallery_urls": [
+		"thumbnails/a35K-GCDG.png",
+		"thumbnails/a35K-GCDG-2.png",
+		"thumbnails/a35K-GCDG-3.png"
+	  ],
+      "install_type": "community",
+      "package_folder_name": "togalair-a350-1000-fgcdg",
+      "download_url": "Livery/togalair-a350-1000-fgcdg.zip",
+      "sha256": "8a2137a72a5352af6c8d8d52ecb39ba91200f640431d76b68ed983e50303c0e7"
     }
   ]
 }
