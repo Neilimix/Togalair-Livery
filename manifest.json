@@ -285,9 +285,9 @@
       "id": "A359-Togalair-HCDG",
       "name": "Airbus A359 - Based in paris",
       "aircraft": "A320",
-      "author": "Lucky Luke",
-      "version": "0.1.0",
-      "description": "Livree Togalair A320",
+      "author": "Neilimix",
+      "version": "0.1.1",
+      "description": "Livree Togalair A359",
       "thumbnail_url": "thumbnails/a359-HCDG.png",
 	  "gallery_urls": [
 		"thumbnails/a359-HCDG.png",
