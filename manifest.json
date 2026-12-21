@@ -211,7 +211,7 @@
       "name": "Airbus A346 - Togalair",
       "aircraft": "A356",
       "author": "Neilimix",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "description": "Livree Togalair A346",
       "thumbnail_url": "thumbnails/a346-togalair.png",
 	  "gallery_urls": [
@@ -223,7 +223,7 @@
       "install_type": "community",
       "package_folder_name": "togalair-tgl-a346-flong",
       "download_url": "Livery/togalair-tgl-a346-flong.zip",
-      "sha256": "B230E785C04F9A76BF086839B293FC7646E0BAFA022C62A18D6E59BF74B50273"
+      "sha256": "20b66a9e5d8e0a2065c6b325d10fddf1b59821a6cbf331ee8e187f7d7246c5cc"
     },
 	{
       "id": "A388-Togalair-FLAID",
@@ -280,6 +280,24 @@
       "package_folder_name": "togalair-fnx-aircraft-320-liveries-togaonekenobi",
       "download_url": "Livery/togalair-fnx-aircraft-320-liveries-togaonekenobi.zip",
       "sha256": "b166b8ec0a5393d936b73ceb5d6c89dea1eb83472c5ef557852ffd4e86978ae9"
+    },
+	{
+      "id": "A359-Togalair-HCDG",
+      "name": "Airbus A359 - Based in paris",
+      "aircraft": "A320",
+      "author": "Lucky Luke",
+      "version": "0.1.0",
+      "description": "Livree Togalair A320",
+      "thumbnail_url": "thumbnails/a359-HCDG.png",
+	  "gallery_urls": [
+		"thumbnails/a359-HCDG.png",
+		"thumbnails/a359-HCDG-2.png",
+		"thumbnails/a359-HCDG-3.png"
+	  ],
+      "install_type": "community",
+      "package_folder_name": "togalair-a350-900-fhcdg",
+      "download_url": "Livery/togalair-a350-900-fhcdg.zip",
+      "sha256": "f501d5c7ba131422fac71071a4ab9ae23996aaeaf98bd87cf62a6e86dd46df31"
     }
   ]
 }
