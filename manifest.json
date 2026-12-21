@@ -25,7 +25,7 @@
 	  "name": "FSLTL - Togalair (Vatsim)",
 	  "aircraft": "All",
 	  "author": "Neilimix",
-	  "version": "1.4.0",
+	  "version": "1.5.0",
 	  "description": "Livree Togalair pour le trafic IA FSLTL",
 	  "thumbnail_url": "thumbnails/fsltl-mtl-togalair.png",
 	  "gallery_urls": [
@@ -39,7 +39,7 @@
 	  "requires_addon_name": "FSLTL Traffic Base",
 	  "requires_addon_version": "1.7.0",
 	  "download_url": "Livery/Togalair-MTL.zip",
-	  "sha256": "0DDDB9CDFEC28F2A412C034D4C99C709670CFB73305A10B4489392AC83FFB373",
+	  "sha256": "8AC9C34EF9521CDE6BE71041EAD81E7B21E88B26EF0FB9EF32089E82489395EA",
 	  "files": [
 	    {
 	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/aircraft.cfg",
@@ -148,6 +148,26 @@
 	    {
 	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_B_PK.PNG.DDS.json",
 	      "sha256": "B2E61619F4591A13915B197856F196B8CF462C3A314C963DAFA5349215969804"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/aircraft.cfg",
+	      "sha256": "8695A1513372CC9226F6CAFFB805B4AFBC227BDDFCFDDA1B10BE1EAB0A44983E"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/model.TGL/model.cfg",
+	      "sha256": "CA219FD9D47BF2F1CD011B8EAD885BB1192B2C7B2263BF9EF4905E7A4A53A65A"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/texture.cfg",
+	      "sha256": "204A5B8B269D0E47201FD68584595AF1ED0EDEEC2B289CC8961EF28DB0428F40"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/TFS_A346_T.PNG.DDS",
+	      "sha256": "E3334CE0B1F91FAA11F60E366F4E2960471B423B4B2D35276F3C21700808C234"
+	    },
+	    {
+	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/TFS_A346_T.PNG.DDS.json",
+	      "sha256": "1577428C9EF3A47A7DA97A8C4D6A06A81A74923021A23FAED297AB9962EFA4BD"
 	    }
 	  ]
 	},
