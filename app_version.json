@@ -1,6 +1,6 @@
 {
-  "latest_version": "0.1.0",
-  "download_url": "https://github.com/Neilimix/Togalair-Livery/releases/download/app-v0.1.0/TogaLairLivery_0.1.0.zip",
-  "sha256": "4186BF4A46FB5ED56D9BD4B60CB098BD38A409E2FEEC7DF846A8E31EFE1ADFD5",
-  "changelog": "medh testing"
+  "latest_version": "0.2.0",
+  "download_url": "https://github.com/Neilimix/Togalair-Livery/releases/download/app-v0.2.0/TogaLairLivery_0.2.0.zip",
+  "sha256": "5ac97ff9a1bb0f790198d78b38b107f3faed7d2eb05d5c580b5feed07457d573",
+  "changelog": "Livrees FSLTL : mise a jour et reparation automatiques au lancement, sans dependre de la version de FSLTL"
 }
