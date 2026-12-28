@@ -9,169 +9,166 @@
       "version": "0.2.1",
       "description": "Livree Togalair A350 avec sharklets",
       "thumbnail_url": "thumbnails/a350-togalair.png",
-	  "gallery_urls": [
-		"thumbnails/a350-togalair.png",
-		"thumbnails/a350-togalair-2.png",
-		"thumbnails/a350-togalair-3.png",
-		"thumbnails/a350-togalair-4.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/a350-togalair.png",
+        "thumbnails/a350-togalair-2.png",
+        "thumbnails/a350-togalair-3.png",
+        "thumbnails/a350-togalair-4.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-inibuilds-a350-900-togalair",
       "download_url": "Livery/togalair-inibuilds-a350-900-togalair.zip",
       "sha256": "48a92f76423ea88da5dfa4135d3407631609da530fb41841c2d479829da52580"
     },
-	{
-	  "id": "fsltl-togalair-mtl",
-	  "name": "FSLTL - Togalair (Vatsim)",
-	  "aircraft": "All",
-	  "author": "Neilimix",
-	  "version": "1.5.0",
-	  "description": "Livree Togalair pour le trafic IA FSLTL",
-	  "thumbnail_url": "thumbnails/fsltl-mtl-togalair.png",
-	  "gallery_urls": [
-		"thumbnails/fsltl-mtl-togalair.png",
-		"thumbnails/fsltl-mtl-togalair-2.png",
-		"thumbnails/fsltl-mtl-togalair-3.png",
-		"thumbnails/fsltl-mtl-togalair-4.png"
-	  ],
-	  "install_type": "layout",
-	  "package_folder_name": "fsltl-traffic-base",
-	  "requires_addon_name": "FSLTL Traffic Base",
-	  "requires_addon_version": "1.7.4",
-	  "download_url": "Livery/Togalair-MTL.zip",
-	  "sha256": "8AC9C34EF9521CDE6BE71041EAD81E7B21E88B26EF0FB9EF32089E82489395EA",
-	  "files": [
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/aircraft.cfg",
-	      "sha256": "607F22A8459633F831CFB794F097280B50AFFFA25753CE01A4BD7E38A699D5B8"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/model.TGL/model.cfg",
-	      "sha256": "0267EC2973330716C4071C436FFC2B4F14E630B953DB104B3C1DE6DBBB29B869"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/FAIB_A320_CFM_T.PNG.dds",
-	      "sha256": "33CB0DDC3A5A1D5C9308345ACF1124780D692AB8F941475D541744BE88232460"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/FAIB_A320_CFM_T.PNG.dds.json",
-	      "sha256": "3A95DAB0EA6D4928D783E1A83AFFA3B3F0EDD581733985C469AE298A5B54C730"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A320_TGL/texture.TGL/texture.cfg",
-	      "sha256": "C5022976E7798E1B94F176BFC96C5F66504C28690FF6A2669B6FD2AA5E3204E5"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/aircraft.cfg",
-	      "sha256": "2208F8DED5A610DE23E11773C477BF5B80C27743323026C9940FF58F651F3C7A"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/model.TGL/model.cfg",
-	      "sha256": "21682E51632719BC5EFADAEC703AB566BE5BE6F8ACADC2008D6BA2B0DF10AB8B"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds",
-	      "sha256": "9D29DBB2744F95964127D3593F573DA166C85054459480CF496BA2ACB1C0347C"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds.json",
-	      "sha256": "C1D65958E3E9D3A1FEFFB362EF503BE71F2E1ECCDA6F989B1625E9D728A8CD89"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/texture.cfg",
-	      "sha256": "87011BC1DD0DF9E7EB7407B7DB5BF7A6A59F80B18393DB38EA3E78EE151E2629"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/texture.CFG",
-	      "sha256": "7B55E024A604DD075865712A3EECA044F0FCDF86A25421157D3CC716821C76D4"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/aircraft.cfg",
-	      "sha256": "89B4927C53172A65D6DFC7C5C6CFBAD26300FE5F15C2E7386090CAF158EF466E"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/MODEL.TGL/model.CFG",
-	      "sha256": "97DC948FD489DCF0D33CC49B3F69DCB76C09E5B65CBB1E4CA1101A3E957630D9"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS",
-	      "sha256": "5C7919323776115549C15D69A5AD65E185EEE50820945EBAB189D37700D5142A"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS.json",
-	      "sha256": "FE0D50AF4FBC927AAB3D539FE12BF694239C327EB06667CC14C4E4AD70A6C2D7"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/aircraft.cfg",
-	      "sha256": "B22238F8D84501DF0C6C17ECEC9C9C00CC0075A6CACE7CC58332628C7587666A"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/model.TGL/model.cfg",
-	      "sha256": "5B4B804B890BE220FC484D8B6CC352C7FD08DF3862345D191EAE98E622939710"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/texture.cfg",
-	      "sha256": "B064A74D862B534E50A04E18A4A87E86D1B9CDE231EAB9410EB31166598306CF"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/TFS_A343_T.PNG.DDS",
-	      "sha256": "8A4DF897CD4711DA9361F53D4A62B13CF18C2A5FBB83B038A8C955E6AAC91726"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/TFS_A343_T.PNG.DDS.json",
-	      "sha256": "DF16C440EE128384D9B6B82F36AA4D225E78F43BC1BDDC2B1B0D962C7DE75E17"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/aircraft.cfg",
-	      "sha256": "042AF79A7911F16BB8CBB013E3C9AF4EE302B45046359A02CB47611835DDF73A"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/model.TGL/model.CFG",
-	      "sha256": "806567C6BFD11669640396E58EB9D23B63B2940BBC478BE65CC166C1D6618176"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/texture.CFG",
-	      "sha256": "DD9F1E17058BF07A8FA0E9A874E824B90A342EA4F4C920960512AD4F5E69838F"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_A_PK.PNG.DDS",
-	      "sha256": "B5C167E2EB5CB0B3587AFFC96AA13CCBF87E79AF1424FE3FCA31C92F3BD3FB69"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_A_PK.PNG.DDS.json",
-	      "sha256": "B16EA337BBFF298F0EA90EB0D1594F34E5D79741217AB732BCA4A59075BEFB92"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_B_PK.PNG.DDS",
-	      "sha256": "917B8ECF8295D230124D39AB64BCC322CA02B67683EE8D70EE3AA3A07D8B5CE4"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_B_PK.PNG.DDS.json",
-	      "sha256": "B2E61619F4591A13915B197856F196B8CF462C3A314C963DAFA5349215969804"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/aircraft.cfg",
-	      "sha256": "8695A1513372CC9226F6CAFFB805B4AFBC227BDDFCFDDA1B10BE1EAB0A44983E"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/model.TGL/model.cfg",
-	      "sha256": "CA219FD9D47BF2F1CD011B8EAD885BB1192B2C7B2263BF9EF4905E7A4A53A65A"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/texture.cfg",
-	      "sha256": "204A5B8B269D0E47201FD68584595AF1ED0EDEEC2B289CC8961EF28DB0428F40"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/TFS_A346_T.PNG.DDS",
-	      "sha256": "E3334CE0B1F91FAA11F60E366F4E2960471B423B4B2D35276F3C21700808C234"
-	    },
-	    {
-	      "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/TFS_A346_T.PNG.DDS.json",
-	      "sha256": "1577428C9EF3A47A7DA97A8C4D6A06A81A74923021A23FAED297AB9962EFA4BD"
-	    }
-	  ]
-	},
-	{
+    {
+      "id": "fsltl-togalair-mtl",
+      "name": "FSLTL - Togalair (Vatsim)",
+      "aircraft": "All",
+      "author": "Neilimix",
+      "version": "1.5.2",
+      "description": "Livree Togalair pour le trafic IA FSLTL",
+      "thumbnail_url": "thumbnails/fsltl-mtl-togalair.png",
+      "gallery_urls": [
+        "thumbnails/fsltl-mtl-togalair.png"
+      ],
+      "install_type": "layout",
+      "package_folder_name": "fsltl-traffic-base",
+      "requires_addon_name": "FSLTL Traffic Base",
+      "requires_addon_version": "1.7.4",
+      "download_url": "Livery/Togalair-MTL.zip",
+      "sha256": "612da06baec8d483f857e966ed8a5be89f3369c787c5a9377a4982d03d853cee",
+      "files": [
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A320_TGL_VA/aircraft.cfg",
+          "sha256": "607f22a8459633f831cfb794f097280b50afffa25753ce01a4bd7e38a699d5b8"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A320_TGL_VA/model.TGL/model.cfg",
+          "sha256": "0267ec2973330716c4071c436ffc2b4f14e630b953db104b3c1de6dbbb29b869"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A320_TGL_VA/texture.TGL/FAIB_A320_CFM_T.PNG.dds",
+          "sha256": "33cb0ddc3a5a1d5c9308345acf1124780d692ab8f941475d541744be88232460"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A320_TGL_VA/texture.TGL/FAIB_A320_CFM_T.PNG.dds.json",
+          "sha256": "3a95dab0ea6d4928d783e1a83affa3b3f0edd581733985c469ae298a5b54c730"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A320_TGL_VA/texture.TGL/texture.cfg",
+          "sha256": "c5022976e7798e1b94f176bfc96c5f66504c28690ff6a2669b6fd2aa5e3204e5"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A343_TGL/aircraft.cfg",
+          "sha256": "b22238f8d84501df0c6c17ecec9c9c00cc0075a6cace7cc58332628c7587666a"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A343_TGL/model.TGL/model.cfg",
+          "sha256": "5b4b804b890be220fc484d8b6cc352c7fd08df3862345d191eae98e622939710"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/texture.cfg",
+          "sha256": "b064a74d862b534e50a04e18a4a87e86d1b9cde231eab9410eb31166598306cf"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/TFS_A343_T.PNG.DDS",
+          "sha256": "8a4df897cd4711da9361f53d4a62b13cf18c2a5fbb83b038a8c955e6aac91726"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A343_TGL/texture.TGL/TFS_A343_T.PNG.DDS.json",
+          "sha256": "df16c440ee128384d9b6b82f36aa4d225e78f43bc1bddc2b1b0d962c7de75e17"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A346_TGL/aircraft.cfg",
+          "sha256": "8695a1513372cc9226f6caffb805b4afbc227bddfcfdda1b10be1eab0a44983e"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A346_TGL/model.TGL/model.cfg",
+          "sha256": "ca219fd9d47bf2f1cd011b8ead885bb1192b2c7b2263bf9ef4905e7a4a53a65a"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/texture.cfg",
+          "sha256": "204a5b8b269d0e47201fd68584595af1ed0edeec2b289cc8961ef28db0428f40"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/TFS_A346_T.PNG.DDS",
+          "sha256": "e3334ce0b1f91faa11f60e366f4e2960471b423b4b2d35276f3c21700808c234"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A346_TGL/texture.TGL/TFS_A346_T.PNG.DDS.json",
+          "sha256": "1577428c9ef3a47a7da97a8c4d6a06a81a74923021a23faed297ab9962efa4bd"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A359_TGL/aircraft.cfg",
+          "sha256": "2208f8ded5a610de23e11773c477bf5b80c27743323026c9940ff58f651f3c7a"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A359_TGL/model.TGL/model.cfg",
+          "sha256": "21682e51632719bc5efadaec703ab566be5be6f8acadc2008d6ba2b0df10ab8b"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds",
+          "sha256": "9d29dbb2744f95964127d3593f573da166c85054459480cf496ba2acb1c0347c"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/FSPXA350900_T.PNG.dds.json",
+          "sha256": "c1d65958e3e9d3a1feffb362ef503be71f2e1eccda6f989b1625e9d728a8cd89"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A359_TGL/texture.TGL/texture.cfg",
+          "sha256": "87011bc1dd0df9e7eb7407b7db5bf7a6a59f80b18393db38ea3e78ee151e2629"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A388_TGL/aircraft.cfg",
+          "sha256": "042af79a7911f16bb8cbb013e3c9af4ee302b45046359a02cb47611835ddf73a"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A388_TGL/model.TGL/model.CFG",
+          "sha256": "806567c6bfd11669640396e58eb9d23b63b2940bbc478be65cc166c1d6618176"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/texture.CFG",
+          "sha256": "dd9f1e17058bf07a8fa0e9a874e824b90a342ea4f4c920960512ad4f5e69838f"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_A_PK.PNG.DDS",
+          "sha256": "b5c167e2eb5cb0b3587affc96aa13ccbf87e79af1424fe3fca31c92f3bd3fb69"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_A_PK.PNG.DDS.json",
+          "sha256": "b16ea337bbff298f0ea90eb0d1594f34e5d79741217ab732bca4a59075befb92"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_B_PK.PNG.DDS",
+          "sha256": "917b8ecf8295d230124d39ab64bcc322ca02b67683ee8d70ee3aa3a07d8b5ce4"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_A388_TGL/texture.TGL/TFS_A380_RR_B_PK.PNG.DDS.json",
+          "sha256": "b2e61619f4591a13915b197856f196b8cf462c3a314c963dafa5349215969804"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/aircraft.cfg",
+          "sha256": "89b4927c53172a65d6dfc7c5c6cfbad26300fe5f15c2e7386090caf158ef466e"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/MODEL.TGL/model.CFG",
+          "sha256": "97dc948fd489dcf0d33cc49b3f69dcb76c09e5b65cbb1e4ca1101a3e957630d9"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS",
+          "sha256": "5c7919323776115549c15d69a5ad65e185eee50820945ebab189d37700d5142a"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/SBAI_CS300_T.PNG.DDS.json",
+          "sha256": "fe0d50af4fbc927aab3d539fe12bf694239c327eb06667cc14c4e4ad70a6c2d7"
+        },
+        {
+          "path": "SimObjects/Airplanes/FSLTL_BCS3_TGL/texture.TGL/texture.CFG",
+          "sha256": "7b55e024a604dd075865712a3eeca044f0fcdf86a25421157d3cc716821c76d4"
+        }
+      ]
+    },
+    {
       "id": "B773ER-Togalair-FTOBB",
       "name": "Boeing B777-300ER - Togalair",
       "aircraft": "B777-300ER",
@@ -179,18 +176,18 @@
       "version": "0.1.0",
       "description": "Livree Togalair B777-300ER",
       "thumbnail_url": "thumbnails/b777300er-togalair.png",
-	  "gallery_urls": [
-		"thumbnails/b777300er-togalair.png",
-		"thumbnails/b777300er-togalair-2.png",
-		"thumbnails/b777300er-togalair-3.png",
-		"thumbnails/b777300er-togalair-4.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/b777300er-togalair.png",
+        "thumbnails/b777300er-togalair-2.png",
+        "thumbnails/b777300er-togalair-3.png",
+        "thumbnails/b777300er-togalair-4.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-aircraft-b777300er-livery-ftobb",
       "download_url": "Livery/togalair-aircraft-b777300er-livery-ftobb.zip",
       "sha256": "E58CEF32B9E4F2033B5EA0B7934A6FE22CBA5765CE1B4A6036A2EFF68B8576E7"
     },
-	{
+    {
       "id": "A319-Togarthur",
       "name": "Airbus A319 - Togarthur",
       "aircraft": "A319",
@@ -198,17 +195,17 @@
       "version": "0.1.0",
       "description": "Livree Togarthur A319",
       "thumbnail_url": "thumbnails/A319-100-Togarthur.png",
-	  "gallery_urls": [
-		"thumbnails/A319-100-Togarthur.png",
-		"thumbnails/A319-100-Togarthur-2.png",
-		"thumbnails/A319-100-Togarthur-3.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/A319-100-Togarthur.png",
+        "thumbnails/A319-100-Togarthur-2.png",
+        "thumbnails/A319-100-Togarthur-3.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-aircraft-a319100-livery-fbbya",
       "download_url": "Livery/togalair-aircraft-a319100-livery-fbbya.zip",
       "sha256": "A4574B9DABB73AC6906D1A4898053556B01FDAFB600A85736163B8681C2407B9"
     },
-	{
+    {
       "id": "A220-Togalair",
       "name": "Airbus A220 - Togalair",
       "aircraft": "A220",
@@ -216,17 +213,17 @@
       "version": "0.0.14",
       "description": "Livree Togalair A220",
       "thumbnail_url": "thumbnails/A220-Togalair.png",
-	  "gallery_urls": [
-		"thumbnails/A220-Togalair.png",
-		"thumbnails/A220-Togalair-2.png",
-		"thumbnails/A220-Togalair-3.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/A220-Togalair.png",
+        "thumbnails/A220-Togalair-2.png",
+        "thumbnails/A220-Togalair-3.png"
+      ],
       "install_type": "community",
       "package_folder_name": "synaptic-a220-togalair-livery",
       "download_url": "Livery/synaptic-a220-togalair-livery.zip",
       "sha256": "1782191D8B3557A305CE02DD3CED70788F7EF57191221B5190D59003489DE57C"
     },
-	{
+    {
       "id": "A346-Togalair-FLONG",
       "name": "Airbus A346 - Togalair",
       "aircraft": "A346",
@@ -234,18 +231,18 @@
       "version": "0.1.2",
       "description": "Livree Togalair A346",
       "thumbnail_url": "thumbnails/a346-togalair.png",
-	  "gallery_urls": [
-		"thumbnails/a346-togalair.png",
-		"thumbnails/a346-togalair-2.png",
-		"thumbnails/a346-togalair-3.png",
-		"thumbnails/a346-togalair-4.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/a346-togalair.png",
+        "thumbnails/a346-togalair-2.png",
+        "thumbnails/a346-togalair-3.png",
+        "thumbnails/a346-togalair-4.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-tgl-a346-flong",
       "download_url": "Livery/togalair-tgl-a346-flong.zip",
       "sha256": "20b66a9e5d8e0a2065c6b325d10fddf1b59821a6cbf331ee8e187f7d7246c5cc"
     },
-	{
+    {
       "id": "A388-Togalair-FLAID",
       "name": "Airbus A388 - Togalair",
       "aircraft": "A388",
@@ -253,18 +250,18 @@
       "version": "0.1.0",
       "description": "Livree Togalair A388",
       "thumbnail_url": "thumbnails/a388-togalair.png",
-	  "gallery_urls": [
-		"thumbnails/a388-togalair.png",
-		"thumbnails/a388-togalair-2.png",
-		"thumbnails/a388-togalair-3.png",
-		"thumbnails/a388-togalair-4.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/a388-togalair.png",
+        "thumbnails/a388-togalair-2.png",
+        "thumbnails/a388-togalair-3.png",
+        "thumbnails/a388-togalair-4.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-aircraft-a380-togaffreux-laid",
       "download_url": "Livery/togalair-aircraft-a380-togaffreux-laid.zip",
       "sha256": "34d4bc7dbcf06f9b498bd6c837d33a2591fce4a22ce8020d535667c3b632e74b"
     },
-	{
+    {
       "id": "A343-Togalair-FOLD",
       "name": "Airbus A343 - Togalair",
       "aircraft": "A343",
@@ -272,18 +269,18 @@
       "version": "0.1.0",
       "description": "Livree Togalair A343",
       "thumbnail_url": "thumbnails/a343-togalair.png",
-	  "gallery_urls": [
-		"thumbnails/a343-togalair.png",
-		"thumbnails/a343-togalair-2.png",
-		"thumbnails/a343-togalair-3.png",
-		"thumbnails/a343-togalair-4.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/a343-togalair.png",
+        "thumbnails/a343-togalair-2.png",
+        "thumbnails/a343-togalair-3.png",
+        "thumbnails/a343-togalair-4.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-aircraft-a340-300-old-rider-ldy",
       "download_url": "Livery/togalair-aircraft-a340-300-old-rider-ldy.zip",
       "sha256": "e9aa2b9d61c6b572e4319942dba8bff5acdcee7d437e02c9a767693dd8599772"
     },
-	{
+    {
       "id": "A320-Togalair-JEDI",
       "name": "Airbus A320 - Togalair",
       "aircraft": "A320",
@@ -291,17 +288,17 @@
       "version": "0.1.0",
       "description": "Livree Togalair A320",
       "thumbnail_url": "thumbnails/a320-togalair.png",
-	  "gallery_urls": [
-		"thumbnails/a320-togalair.png",
-		"thumbnails/a320-togalair-2.png",
-		"thumbnails/a320-togalair-3.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/a320-togalair.png",
+        "thumbnails/a320-togalair-2.png",
+        "thumbnails/a320-togalair-3.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-fnx-aircraft-320-liveries-togaonekenobi",
       "download_url": "Livery/togalair-fnx-aircraft-320-liveries-togaonekenobi.zip",
       "sha256": "b166b8ec0a5393d936b73ceb5d6c89dea1eb83472c5ef557852ffd4e86978ae9"
     },
-	{
+    {
       "id": "A359-Togalair-HCDG",
       "name": "Airbus A359 - Based in paris",
       "aircraft": "A359",
@@ -309,17 +306,17 @@
       "version": "0.1.1",
       "description": "Livree Togalair A359",
       "thumbnail_url": "thumbnails/a359-HCDG.png",
-	  "gallery_urls": [
-		"thumbnails/a359-HCDG.png",
-		"thumbnails/a359-HCDG-2.png",
-		"thumbnails/a359-HCDG-3.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/a359-HCDG.png",
+        "thumbnails/a359-HCDG-2.png",
+        "thumbnails/a359-HCDG-3.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-a350-900-fhcdg",
       "download_url": "Livery/togalair-a350-900-fhcdg.zip",
       "sha256": "f501d5c7ba131422fac71071a4ab9ae23996aaeaf98bd87cf62a6e86dd46df31"
     },
-	{
+    {
       "id": "A35K-Togalair-GCDG",
       "name": "Airbus A35K - Based in paris",
       "aircraft": "A35K",
@@ -327,11 +324,11 @@
       "version": "0.1.0",
       "description": "Livree Togalair A35K",
       "thumbnail_url": "thumbnails/a35K-GCDG.png",
-	  "gallery_urls": [
-		"thumbnails/a35K-GCDG.png",
-		"thumbnails/a35K-GCDG-2.png",
-		"thumbnails/a35K-GCDG-3.png"
-	  ],
+      "gallery_urls": [
+        "thumbnails/a35K-GCDG.png",
+        "thumbnails/a35K-GCDG-2.png",
+        "thumbnails/a35K-GCDG-3.png"
+      ],
       "install_type": "community",
       "package_folder_name": "togalair-a350-1000-fgcdg",
       "download_url": "Livery/togalair-a350-1000-fgcdg.zip",
@@ -339,8 +336,3 @@
     }
   ]
 }
-
-
-
-
-
